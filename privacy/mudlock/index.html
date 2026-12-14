@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mudlock Privacy Policy | Muonity</title>
+  <meta name="description" content="How Mudlock by Muonity handles sign-in, game progress, local and online matches, optional diagnostics, privacy choices and account deletion.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B1020">
+  <link rel="canonical" href="https://muonity.com/privacy/mudlock/">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/muonity-symbol.png">
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="../../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/outfit-variable-1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/fonts.css">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../css/privacy.css">
+  <style>
+    .legal-policy h3 { margin-top: 26px; color: var(--color-text); font-size: 19px; line-height: 1.4; font-weight: 500; }
+    .legal-policy ul, .legal-policy ol { margin-block: 14px; padding-left: 24px; color: #CDD4E2; }
+    .legal-policy li + li { margin-top: 6px; }
+    .legal-policy nav { margin-top: 12px; }
+    .legal-policy nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  </style>
+</head>
+
+<body class="privacy-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="privacy-header privacy-container">
+    <a class="brand" href="https://muonity.com/" aria-label="Muonity home">
+        <img class="brand-symbol" src="../../assets/icons/muonity-symbol.png" width="192" height="192" alt="">
+        <span class="wordmark" aria-hidden="true">MU<img src="../../assets/icons/muonity-symbol.png" width="192" height="192" alt="">NITY</span>
+      </a>
+    <a class="privacy-back" href="https://muonity.com/">Back to Muonity <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="privacy-document privacy-container legal-policy" id="main">
+    <div class="privacy-intro">
+      <h1>Privacy Policy — Mudlock</h1>
+      <p class="privacy-updated">Last updated: <time datetime="2026-12-14">December 14, 2026</time></p>
+      <p>This policy covers the Android internal test of Mudlock (<code>studio.muonity.mudlock</code>) and its online services.</p>
+      <nav aria-label="Mudlock legal documents"><a href="../../terms/mudlock/">Terms of Service</a> · <a href="#account-deletion">Account deletion</a></nav>
+    </div>
+
+    <section aria-labelledby="controller">
+      <h2 id="controller">1. Who handles your information</h2>
+      <p>Lukáš Pokorný develops and publishes Mudlock under the name Muonity. He is the data controller responsible for how Muonity uses your personal information. For questions about your data or privacy choices, contact <a href="mailto:dev@muonity.com">dev@muonity.com</a>.</p>
+      <p>You can play without sharing optional usage analytics or crash reports. Signing in, keeping your inventory in sync and joining online matches still require the account and connection information described below.</p>
+    </section>
+
+    <section aria-labelledby="account">
+      <h2 id="account">2. Google sign-in and account security</h2>
+      <p>When you sign in with Google, Firebase Authentication processes your Google identity, verified email address, profile information supplied by Google, sign-in credentials and network information. Mudlock uses a Firebase user ID and short-lived tokens to associate requests with your account.</p>
+      <p>Firebase App Check and Google Play Integrity use information about the app and device to help us check requests and prevent unauthorized access. If verification fails, protected online features and account data may be unavailable. These checks are separate from optional analytics.</p>
+    </section>
+
+    <section aria-labelledby="game-data">
+      <h2 id="game-data">3. Progress, matches and public results</h2>
+      <p>We use Google Cloud Run and Cloud Firestore to manage your account, Mudlock Credits, minerals, inventory, equipment, upgrades, offline passes, progression and statistics. The game also keeps local settings, saved matches, cached account information and pending actions on your device. Some changes made offline are sent for confirmation when you reconnect.</p>
+      <p>Online play involves connection details, match identifiers, player actions and results. We use these to run matches, reconnect players, calculate standings and settle rewards. To detect unfair play and repeated claims, the server also keeps recent opponent references and records of prior actions. Hashed references can still relate to a player.</p>
+      <p>Other participants can see your pilot name, team, vehicle, actions and results. Ranked standings can show your pilot name, rating, rank and division. Choose a pilot name that does not reveal personal details.</p>
+    </section>
+
+    <section aria-labelledby="nearby">
+      <h2 id="nearby">4. Nearby play and device permissions</h2>
+      <p>Local multiplayer uses a shared Wi-Fi network or hotspot. Bluetooth discovery is optional. Nearby devices can see an advertised room code and a local network address. Older Android versions may ask for location permission to scan for Bluetooth rooms. Mudlock uses that permission to discover nearby rooms.</p>
+      <p>If you decline Bluetooth permission, you can still try local network discovery or enter the host’s address manually. <strong>Local match traffic is unencrypted.</strong> Play on a private network with people you trust. A room code alone does not verify the host’s identity.</p>
+    </section>
+
+    <section aria-labelledby="diagnostics">
+      <h2 id="diagnostics">5. Optional analytics and crash reports</h2>
+      <p>Both options start off. You can turn each one on or off independently under <strong>Account → Data &amp; Diagnostics</strong> on each device. Declining either option does not block play.</p>
+      <h3 id="analytics">Usage analytics</h3>
+      <p>With your consent, Google Analytics for Firebase measures app use and gameplay events so we can improve Mudlock. This can include session and installation identifiers, interactions, app and device details and an approximate region derived from your IP address.</p>
+      <h3 id="crash-reports">Crash reports</h3>
+      <p>With your consent, Firebase Crashlytics receives technical error reports to help us diagnose crashes. Reports may contain stack traces, installation identifiers and device and app details. A report can be stored temporarily on your device even when sending is off. When reporting is enabled, reports may be sent on a later launch.</p>
+      <p>You can withdraw consent by switching off the relevant option. This affects future collection or reporting and does not undo lawful processing that took place before withdrawal. For help with information already sent, contact us.</p>
+    </section>
+
+    <section aria-labelledby="purchases">
+      <h2 id="purchases">6. Advertising and purchases</h2>
+      <p>Advertising and real-money sales are disabled in this test configuration. You can use in-game resources without making a real-money purchase. Muonity does not sell your personal information.</p>
+      <p>If a Google Play test transaction is enabled for your test group, Google Play handles checkout. To verify and restore entitlements, prevent duplicate grants and process changes, our service may receive product IDs, purchase tokens, order references, a pseudonymous account reference and transaction status. For subscriptions this may include expiry, renewal, cancellation and refund information. Google Play does not provide us with your full payment card details.</p>
+    </section>
+
+    <section aria-labelledby="legal-bases">
+      <h2 id="legal-bases">7. Why we process information</h2>
+      <p>Where the General Data Protection Regulation applies, our legal bases depend on the purpose.</p>
+      <ul>
+        <li><strong>Providing the service.</strong> We process the information needed to deliver the features you request under our agreement with you, including account access, progress, matches, rankings and applicable entitlements.</li>
+        <li><strong>Consent.</strong> We rely on your separate choices for usage analytics and crash reporting. We also seek consent for other processing where required.</li>
+        <li><strong>Legitimate interests.</strong> We protect accounts, prevent fraud and cheating, investigate technical problems and answer support requests where these interests are not outweighed by your rights.</li>
+        <li><strong>Legal obligations.</strong> We process records needed to comply with applicable law, including privacy requests and any required transaction records.</li>
+      </ul>
+      <p>Support requests can include your email address, message and information needed to investigate the issue. Operational logs may include network addresses, request times, device or browser details and service errors.</p>
+    </section>
+
+    <section aria-labelledby="providers">
+      <h2 id="providers">8. Service providers, transfers and security</h2>
+      <p>Google provides sign-in, Firebase services, integrity checks, cloud hosting and Google Play. Amazon Web Services (AWS) hosts the online match server. We share information with these providers as needed for their roles and may disclose information where required by law. Google also handles your Google account and Play activity under its own policies.</p>
+      <p>The test account database and online match server are in Frankfurt, Germany. Providers may process some data elsewhere, including outside the European Economic Area. Depending on the destination and service, safeguards may include an adequacy decision or standard contractual clauses. Contact us for details or a copy of the safeguards that apply to your data.</p>
+      <p>Read the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, <a href="https://policies.google.com/privacy/frameworks">Google’s transfer information</a> and <a href="https://aws.amazon.com/compliance/data-privacy-faq/">AWS data privacy information</a>.</p>
+      <p>Connections to the online account and match services use encryption in transit. The account service checks requests before granting access to protected records. The separate <a href="#nearby">local multiplayer connection</a> does not provide this encryption.</p>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">9. How long we keep information</h2>
+      <p>We keep your account, inventory, progress and associated game history while you use the account. Support messages are kept as needed to resolve and document your request. Security logs, analytics and crash reports are subject to the retention settings of the relevant services. Restricted backups may remain until replaced in the backup cycle.</p>
+      <p>After account deletion, we may retain limited transaction records for legally required accounting periods or to resolve disputes. We may retain hashed account and purchase references and match identifiers while old claims could be repeated or refunds could arrive. We remove direct account links from these records. Contact us to ask which retention limits apply to your information.</p>
+    </section>
+
+    <section aria-labelledby="account-deletion">
+      <h2 id="account-deletion">10. How to delete your Mudlock account</h2>
+      <p>You can start a request in either of these ways. You only need to use one.</p>
+      <ul>
+        <li><strong>In the game</strong>, sign in and choose <strong>Account → Request Account Deletion → Request</strong>.</li>
+        <li><strong>Without the game</strong>, email <a href="mailto:dev@muonity.com?subject=Mudlock%20account%20deletion">dev@muonity.com</a> with the subject “Mudlock account deletion”. Ask us to delete your account and associated data. Use the email linked to your Google sign-in if possible. If you have lost access, ask us for help verifying ownership.</li>
+      </ul>
+      <p>We review the request and verify ownership before deletion. Never send passwords, sign-in codes, payment details or tokens. After resolving pending matches and transactions, we remove your Mudlock sign-in record, progress, balances, inventory, ranking and associated personal data, subject to the limited exceptions <a href="#retention">described above</a>. We unlink your identity from shared results so other players can keep their scores.</p>
+      <p><strong>Deletion is permanent.</strong> It does not delete your Google account, issue a refund or cancel a subscription. If you have an active subscription, manage it separately in Google Play. Signing out or uninstalling alone does not delete your online account. Clear app storage on each device to remove local copies.</p>
+    </section>
+
+    <section aria-labelledby="rights">
+      <h2 id="rights">11. Your rights and children’s privacy</h2>
+      <p>Depending on applicable law, you can request access, correction, erasure, restriction or a portable copy of your information. You can object to processing based on legitimate interests, withdraw consent or complain to a competent data protection authority. You may request deletion of specific data without requesting closure of your whole account.</p>
+      <p>Where local law requires a parent’s or guardian’s authorization, the child’s choice alone is insufficient. Parents and guardians can contact us about a child’s account or information. Please avoid sending unnecessary personal details.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">12. Updates and contact</h2>
+      <p>We will update this policy as the game or its data practices change and provide additional notice or seek fresh consent where required. The date at the top identifies this version.</p>
+      <p>For privacy questions or requests, email Lukáš Pokorný at <a href="mailto:dev@muonity.com">dev@muonity.com</a> and mention Mudlock. We may need to verify your identity before responding to an account-specific request.</p>
+    </section>
+  </main>
+  <footer class="privacy-footer privacy-container"><small>© 2026 Muonity</small></footer>
+</body>
+</html>
