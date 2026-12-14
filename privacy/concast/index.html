@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ConCast Privacy Policy | Muonity</title>
+  <meta name="description" content="How ConCast by Muonity uses city searches, optional device location, Open-Meteo forecasts and Android widgets, and how to manage your data.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B1020">
+  <link rel="canonical" href="https://muonity.com/privacy/concast/">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/muonity-symbol.png">
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="../../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/outfit-variable-1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/fonts.css">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../css/privacy.css">
+  <style>
+    .legal-policy h3 { margin-top: 26px; color: var(--color-text); font-size: 19px; line-height: 1.4; font-weight: 500; }
+    .legal-policy ul, .legal-policy ol { margin-block: 14px; padding-left: 24px; color: #CDD4E2; }
+    .legal-policy li + li { margin-top: 6px; }
+    .legal-policy nav { margin-top: 12px; }
+    .legal-policy nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  </style>
+</head>
+
+<body class="privacy-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="privacy-header privacy-container">
+    <a class="brand" href="https://muonity.com/" aria-label="Muonity home">
+        <img class="brand-symbol" src="../../assets/icons/muonity-symbol.png" width="192" height="192" alt="">
+        <span class="wordmark" aria-hidden="true">MU<img src="../../assets/icons/muonity-symbol.png" width="192" height="192" alt="">NITY</span>
+      </a>
+    <a class="privacy-back" href="https://muonity.com/">Back to Muonity <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="privacy-document privacy-container legal-policy" id="main">
+    <div class="privacy-intro">
+      <h1>Privacy Policy — ConCast</h1>
+      <p class="privacy-updated">Last updated: <time datetime="2026-12-14">December 14, 2026</time></p>
+      <p>ConCast compares weather forecasts for places you choose. You can search for a city without sharing your device’s location. The app has no user accounts, ads or usage analytics.</p>
+      <nav aria-label="ConCast legal documents"><a href="../../terms/concast/">Terms of Service</a></nav>
+    </div>
+
+    <section aria-labelledby="controller">
+      <h2 id="controller">1. Who is responsible</h2>
+      <p>This policy covers ConCast for Android (<code>studio.muonity.concast</code>), including its home screen widgets. Lukáš Pokorný operates Muonity and is the controller responsible for how ConCast handles your personal information. You can reach him at <a href="mailto:dev@muonity.com">dev@muonity.com</a>.</p>
+      <p>Your device contacts Open-Meteo directly for city searches and weather data. These requests do not pass through a Muonity server. OpenMeteo GmbH, based in Switzerland, acts as an independent controller for its own processing of requests and service logs.</p>
+    </section>
+
+    <section aria-labelledby="forecasts">
+      <h2 id="forecasts">2. City searches and forecasts</h2>
+      <p>When you submit a city search, ConCast sends the text you entered and the search language to Open-Meteo’s geocoding service. The service uses GeoNames data to return matching places. Enter a place name and avoid including personal details.</p>
+      <p>To download a forecast, ConCast sends the selected latitude and longitude rounded to two decimal places, along with the weather models, forecast periods and measurements requested. This may involve several requests for one place. The coordinates can still identify a small area.</p>
+      <p>Open-Meteo receives your IP address as part of the connection. Requests use HTTPS. When the app opens, it can refresh the last selected place. The initial default is Prague, which does not indicate where you are.</p>
+    </section>
+
+    <section aria-labelledby="location">
+      <h2 id="location">3. Optional device location</h2>
+      <p>ConCast requests an approximate Android location only when you choose <strong>Use current location</strong>. If you grant permission, the app rounds the coordinates to two decimal places and uses that point as your selected forecast location. It does not continuously track you or request your device’s position in the background.</p>
+      <p>You can decline permission and search for a city instead. To revoke access, open Android’s app settings for ConCast and change the Location permission. Revoking permission stops new device location readings. It does not remove a place already saved on the device.</p>
+    </section>
+
+    <section aria-labelledby="widgets">
+      <h2 id="widgets">4. Widgets and background updates</h2>
+      <p>Android can refresh home screen widgets while ConCast is closed, including after a restart. These updates can send the saved coordinates for a widget to Open-Meteo. They use the saved point even if you have moved since choosing it.</p>
+      <p>To stop refreshing a particular place, change the selected place in the app and reconfigure or remove any widgets still using it. A widget may show the place name and forecast to anyone who can see your home screen.</p>
+    </section>
+
+    <section aria-labelledby="storage">
+      <h2 id="storage">5. What stays on your device</h2>
+      <p>ConCast stores the selected place, favorites, place names and coordinates, language, units, display preferences, widget settings and downloaded forecasts in local app storage. Muonity does not maintain a cloud profile of your saved places.</p>
+      <p>You can remove a favorite using its star. This removes it from the favorites list, but a selected location, widget or cached forecast may still refer to it. The app reuses a limited number of forecast storage slots. Older forecasts can remain on disk until replaced, even after the app stops displaying them.</p>
+      <p>To erase local ConCast data, clear the app’s storage in Android settings or uninstall it. This also removes your saved preferences. There is no ConCast account to close. Clearing local storage does not erase requests already received by Open-Meteo or emails you have sent us.</p>
+    </section>
+
+    <section aria-labelledby="providers">
+      <h2 id="providers">6. Service providers and retention</h2>
+      <p>ConCast uses Open-Meteo’s free non-commercial service. Open-Meteo says it may process IP addresses to maintain the service and prevent abuse. Its troubleshooting logs can contain coordinates. Its <a href="https://open-meteo.com/en/terms">Terms &amp; Privacy notice</a> states that it deletes those logs after 90 days. That period applies to the provider’s logs, not to local forecasts or support email.</p>
+      <p>If you contact us, we and our email service provider process your email address, message and any attachments you send. We keep correspondence as needed to answer the request, document its resolution and meet applicable legal obligations. Please avoid sending precise home addresses or other details we do not need.</p>
+      <p>Google Play handles app distribution under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Service providers may process information outside your country or the European Economic Area. Where required, transfers must be covered by an adequacy decision or other appropriate safeguards. Contact us for details about transfers for which we are responsible.</p>
+    </section>
+
+    <section aria-labelledby="legal-bases">
+      <h2 id="legal-bases">7. Why we process information</h2>
+      <p>Where the General Data Protection Regulation applies, our legal bases depend on the feature you use.</p>
+      <ul>
+        <li><strong>Providing the requested service.</strong> We use the place you choose and the settings needed to deliver searches, forecasts and widget updates under our agreement with you.</li>
+        <li><strong>Consent.</strong> Using the device’s approximate location is optional. You can withdraw permission at any time. This does not affect the lawfulness of processing before withdrawal.</li>
+        <li><strong>Legitimate interests.</strong> We handle support messages to answer questions and resolve technical problems, subject to your rights and interests.</li>
+        <li><strong>Legal obligations.</strong> We process information when necessary to respond to rights requests or meet other applicable legal duties.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="rights">
+      <h2 id="rights">8. Your rights and choices</h2>
+      <p>Depending on applicable law, you may ask for access, correction, erasure, restriction or a portable copy of your data. You may object to processing based on legitimate interests and complain to a competent data protection authority.</p>
+      <p>Email <a href="mailto:dev@muonity.com">dev@muonity.com</a> and mention ConCast. We may ask for information needed to identify your request. We cannot remotely access or erase data that exists only on your phone. For Open-Meteo’s own records, use the contact details in its <a href="https://open-meteo.com/en/terms">privacy notice</a>.</p>
+    </section>
+
+    <section aria-labelledby="children">
+      <h2 id="children">9. Children’s privacy</h2>
+      <p>Children can use city search without granting location permission. Where parental authorization is required, a parent or guardian should review the location choice with the child before enabling it. Parents and guardians can contact us with questions about a child’s information.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">10. Updates and contact</h2>
+      <p>We may update this policy if ConCast’s features, providers or data practices change. The date at the top identifies the latest revision. We will give additional notice or seek consent where required.</p>
+      <p>For privacy questions, contact Lukáš Pokorný, Muonity, at <a href="mailto:dev@muonity.com">dev@muonity.com</a>.</p>
+    </section>
+  </main>
+  <footer class="privacy-footer privacy-container"><small>© 2026 Muonity</small></footer>
+</body>
+</html>
