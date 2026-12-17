@@ -1,0 +1,20 @@
+{
+  "mode": "preview",
+  "baseUrl": "",
+  "email": "",
+  "phone": "",
+  "formCode": "",
+  "portrait": "",
+  "business": {
+    "name": "Ing. Jan Lokoč",
+    "address": "",
+    "registration": "",
+    "registryNote": ""
+  },
+  "privacy": {
+    "basis": "",
+    "providers": "",
+    "retention": "",
+    "updated": ""
+  }
+}

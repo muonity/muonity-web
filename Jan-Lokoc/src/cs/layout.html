@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070f1c">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src {{connect}}; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="{{robots}}">
+  {{canonical}}
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Ing. Jan Lokoč">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="{{base}}assets/sdileni.jpg">
+  <meta property="og:image:alt" content="Ing. Jan Lokoč, CNC programování a poradenství. Ilustrace frézování.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  {{preload}}
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">{{graph}}</script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="zacatek">
+  <a class="skip" href="#obsah">Přejít na obsah</a>
+  <svg aria-hidden="true" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="tel" viewBox="0 0 24 24"><path d="m3 4 4-2 4 6-3 3q2 4 6 5l2-3 6 4-2 4C13 24 0 11 3 4Z"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="{{home}}#uvod"><img width="66" height="44" src="assets/jl.svg" alt="">Ing. Jan Lokoč</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="navigace" aria-label="Otevřít navigaci" hidden><span></span><span></span></button>
+      <nav class="links" aria-label="Hlavní navigace" id="navigace">
+        <a href="{{home}}#uvod">Úvod</a>
+        <a href="{{home}}#sluzby">Služby</a>
+        <a href="{{home}}#o-mne">O mně</a>
+        <a href="{{home}}#skoleni">Školení</a>
+        <a href="{{home}}#spoluprace">Spolupráce</a>
+      </nav>
+      <a class="button header-contact" href="{{home}}#kontakt">Kontakt {{ne}}</a>
+    </div>
+  </header>
+  <main id="obsah">
+{{main}}
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="{{home}}#uvod"><img width="66" height="44" src="assets/jl.svg" alt="">Ing. Jan Lokoč</a>
+        <p>Nezávislé odborné poradenství. Tento web není oficiálním webem společnosti HEIDENHAIN ani nabídkou autorizovaného servisu.</p>
+        <a class="round top-link" href="#zacatek" aria-label="Zpět nahoru">{{up}}</a>
+      </div>
+      <div class="foot-bottom">
+        <span>© Ing. Jan Lokoč</span>
+        <a href="soukromi.html">Ochrana osobních údajů</a>
+        <a href="soukromi.html#provozovatel">Právní informace</a>
+        <span>Design a vývoj <b>Muonity</b></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

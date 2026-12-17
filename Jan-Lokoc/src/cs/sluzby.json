@@ -1,0 +1,50 @@
+[
+  {
+    "key": "program",
+    "title": "CNC programování",
+    "intro": "Potřebujete převést výkres do NC programu nebo upravit stávající postup pro nový dílec?",
+    "detail": "Projdeme sled operací, volbu vztažného bodu a návaznost obráběcích cyklů. U opakujících se prvků porovnáme přímý zápis, podprogram a parametrické řešení.",
+    "result": "Návrh struktury programu a přehled míst, která bude potřeba ověřit v simulaci a na konkrétním stroji.",
+    "icon": "<path d=\"M7 4h34v37H7zM7 13h34M12 8.5h1m4 0h1\"/><path d=\"m17 22-5 5 5 5m14-10 5 5-5 5m-9 3 4-16\"/>"
+  },
+  {
+    "key": "tnc",
+    "title": "Systémy HEIDENHAIN",
+    "intro": "Přecházíte z TNC 640 na TNC7? Zjistíme, které funkce potřebujete pro svou výrobu.",
+    "detail": "Na konkrétní operaci porovnáme zadání cyklu, obsluhu a možnosti simulace. Rozlišíme funkce dané verzí NC softwaru, placené opce a úpravy výrobce stroje.",
+    "result": "Přehled rozdílů pro váš postup a seznam funkcí, jejichž dostupnost ověříte u výrobce stroje.",
+    "icon": "<rect x=\"4\" y=\"6\" width=\"40\" height=\"36\" rx=\"2\"/><path d=\"M9 11h20v17H9zm26 1h3m-3 6h3m-3 6h3M10 35h3m5 0h3m5 0h3\"/><circle cx=\"37\" cy=\"34\" r=\"3.5\"/><path d=\"M13 24v-5h5v-4h7\"/>"
+  },
+  {
+    "key": "chyba",
+    "title": "Řešení chyb v programu",
+    "intro": "Program se zastaví na stejném řádku nebo se nástroj pohybuje jinak, než jste čekali?",
+    "detail": "Podíváme se na chybové hlášení i na bloky před místem zastavení. Zajímat nás budou aktivní transformace, nástrojové korekce a podmínky, za kterých se chyba objevuje.",
+    "result": "Možné příčiny seřazené podle toho, jak je ověřit. U závady mimo NC program vymezíme, co předat servisu.",
+    "icon": "<circle cx=\"20\" cy=\"20\" r=\"15\"/><path d=\"m31 31 12 12M9 21h6l4-9 5 16 3-7h4\"/>"
+  },
+  {
+    "key": "osy",
+    "title": "Pětiosé obrábění",
+    "intro": "Po natočení dílce nesedí poloha otvorů? Projdeme souřadnice, pracovní rovinu i kinematiku stroje.",
+    "detail": "Odlišíme polohování rotačních os před řezem od současného pohybu pěti os. U naklopené roviny projdeme zadání funkce PLANE, aktivní vztažný bod a návaznost dalších bloků.",
+    "result": "Postup kontroly, který pomůže oddělit chybu zadání od problému s upnutím nebo geometrií stroje.",
+    "icon": "<path d=\"M5 32 23 22l20 9-18 11zM5 32v5l20 10 18-11v-5M25 42v5M27 5l9 5-5 9-9-5zM24 15l-5 8 4 2 5-8M6 22a16 16 0 0 1 11-16M5 15l1 7 7-2\"/>"
+  },
+  {
+    "key": "mereni",
+    "title": "Měření na stroji",
+    "intro": "Chcete sondou určit polohu obrobku nebo zkontrolovat rozměr mezi dvěma operacemi?",
+    "detail": "Společně vybereme měřicí cyklus a ujasníme si, vůči čemu se má výsledek vyhodnotit. Probereme vliv kalibrace sondy a u rotačních os také vliv kinematiky.",
+    "result": "Návrh kontrolních bodů a způsob vyhodnocení. Seřízení stroje a metrologické ověření patří příslušným specialistům.",
+    "icon": "<path d=\"M16 4h16v8l-4 5h-8l-4-5zM16 10h16m-8 7v11M5 26v16h38V26M5 31h9m20 0h9M10 28l4 3-4 3m28-6-4 3 4 3\"/><circle cx=\"24\" cy=\"31\" r=\"3\"/>"
+  },
+  {
+    "key": "simulace",
+    "title": "Simulace a optimalizace",
+    "intro": "Hledáte zbytečné přejezdy nebo potřebujete před prvním kusem ověřit dráhu nástroje?",
+    "detail": "Při zavádění nového dílce porovnáme s vaším výrobním týmem model polotovaru, upnutí a nástrojů se skutečnou sestavou. Projdeme nájezdy, odjezdy a opakované operace. Pokud máte digitální dvojče, zohledníme, co v něm lze ověřit.",
+    "result": "Přehled možných úprav a jejich rizik. Rozsah kontroly závisí na věrnosti modelu a vybavení stroje. Simulace sama bezpečný provoz nezaručí.",
+    "icon": "<path d=\"m24 3 18 10v21L24 45 6 34V13zM6 13l18 11 18-11M24 24v21\"/><path stroke-dasharray=\"3 4\" d=\"M24 3v21M6 34l18-10 18 10\"/>"
+  }
+]
